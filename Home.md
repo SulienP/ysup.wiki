@@ -1,10 +1,10 @@
 # Y'SUP 
 Bienvenue sur la documentation de **Y'Sup**. **Y'Sup** provient d'un Hackathon réalisé du 08/01/2024 au 12/01/2024. 
 Ce projet a été réalisé par :
-* Kévin (front/back)
-* Steven (front)
-* Dorian Martin => (bdd/back)
-* Sulien Payraudeau => (back)
+* Kévin Chaffaux => [NockIA](https://github.com/NockIA)(front/back)
+* Steven Magaud => [steven04458](https://github.com/steven04458)(front)
+* Dorian Martin => [dodolerian](https://github.com/dodolerian)(bdd/back)
+* Sulien Payraudeau => [SulienP](https://github.com/SulienP) (back)
 Comme dit précédemment,le projet **Y'Sup** provient d'un Hackathon proposé par [Nantes Ynov Campus](https://www.ynov.com/campus/nantes). Le but du projet était *Ce qui nous manque sur l'extranet*. Nous devions donc ajouter ou améliorer un service de l'extranet.
 
 ***
@@ -57,4 +57,4 @@ Configuration
 **Y'Sup** est basé sur la technologie NodeJs.
 La version de NodeJS sur le projet est  la v20.10.0.
 Le projet se divise en deux parties : le front et le back. 
-
+Les requêtes sql sont faites avec du JavaScript et sont du SQLLite.
