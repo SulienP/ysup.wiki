@@ -37,7 +37,7 @@ Pour pouvoir lancer le projet :
 7. Aller sur [http://localhost:5173/](http://localhost:5173/)
 
 ***
-# **Partie technique **
+# Partie technique 
 ***
 **Y'Sup** est basé sur la technologie NodeJs. 
 Le backend et les requêtes SQL sont réalisée en JavaScript sous forme de promesse.
