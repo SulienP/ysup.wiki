@@ -9,7 +9,7 @@ Comme dit précédemment,le projet **Y'Sup** provient d'un Hackathon proposé pa
 
 ***
 
-Mais qu'est-ce que **Y'Sup**? 
+# Mais qu'est-ce que **Y'Sup**? 
 
 ***
 Nous avons constaté, en tant qu'étudiant, que l'utilisation de mail pour pouvoir contacter les personnes de l'administration peut s'avérer compliqué. 
@@ -37,7 +37,7 @@ Pour pouvoir lancer le projet :
 7. Aller sur [http://localhost:5173/](http://localhost:5173/)
 
 ***
-Partie technique 
+# **Partie technique **
 ***
 **Y'Sup** est basé sur la technologie NodeJs. 
 Le backend et les requêtes SQL sont réalisée en JavaScript sous forme de promesse.
