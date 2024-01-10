@@ -18,5 +18,26 @@ Nous avons alors réfléchi sur une solution de ticketing, c'est-à-dire, de pro
 Le but étant de pouvoir créer un ticket, de lui ajouter une catégorie comme par exemple absences ou bien retard.
 Le ticket sera alors remonté aux membres du staff concerné .
 Ainsi, les membres du staff pourront avoir accès aux tickets qui les concernes. 
-Le staff pourrait également s'approprié le ticket, le mettant a différents états possible tel en cours ou bien traité. 
+Le staff pourrait également s'approprier le ticket, le mettant à différents états possibles, tel en cours ou bien traité. 
 **Y'Sup** propose un système de priorité sur les tickets, qui est défini par le staff.
+***
+Comment lancer le projet
+***
+**Y'Sup** est basé sur plusieurs technologies :
+- JavaScript en langage principal
+- HTML/CSS pour le front
+- SQLite pour la base de donée
+Pour pouvoir lancer le projet :
+1. Cloner le [git](https://github.com/SulienP/ysup)
+2. Ouvrir 2 terminaux
+3. Aller dans le dossier Front
+4. Exécuter `` npm run dev ``
+5. Aller dans le dossier Back avec le deuxième terminal.
+6. Exécuter `` nmm start ``  
+7. Aller sur [http://localhost:5173/](http://localhost:5173/)
+
+***
+Partie technique 
+***
+**Y'Sup** est basé sur la technologie NodeJs. 
+Le backend et les requêtes SQL sont réalisée en JavaScript sous forme de promesse.
