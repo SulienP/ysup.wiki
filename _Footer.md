@@ -1,0 +1,1 @@
+Y'Sup est un projet porté par [Nantes Ynov Campus](https://www.ynov.com/campus/nantes)
