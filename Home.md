@@ -1,10 +1,10 @@
 # Y'SUP 
 Bienvenue sur la documentation de **Y'Sup**. **Y'Sup** provient d'un Hackathon réalisé du 08/01/2024 au 12/01/2024. 
 Ce projet a été réalisé par :
-* Kévin
-* Steven
-* Dorian
-* Sulien
+* Kévin (front/back)
+* Steven (front)
+* Dorian Martin => (bdd/back)
+* Sulien Payraudeau => (back)
 Comme dit précédemment,le projet **Y'Sup** provient d'un Hackathon proposé par [Nantes Ynov Campus](https://www.ynov.com/campus/nantes). Le but du projet était *Ce qui nous manque sur l'extranet*. Nous devions donc ajouter ou améliorer un service de l'extranet.
 
 ***
@@ -39,5 +39,22 @@ Pour pouvoir lancer le projet :
 ***
 # Partie technique 
 ***
-**Y'Sup** est basé sur la technologie NodeJs. 
-Le backend et les requêtes SQL sont réalisée en JavaScript sous forme de promesse.
+Les objectifs du projet sont de créer un système de ticket entre staff et élève avec un tri efficace. Le tri se base sur plusieurs critères qui sont :
+* L'importance du ticket :
+L'importance des tickets a été définie par le staff.
+Ainsi, pour l'équipe pédagogique, les tickets avec une plus grande importance seront les tickets liés au retour sur les intervenants.
+Pour les responsables, directeurs et sous directrice, il est nécessaire qu'ils aient accès à tous les tickets afin d'avoir une vue d'ensemble. 
+Pour les relations entreprises, l'importance des tickets se situe au niveau des retours pour alternance. 
+Pour les retards, les retards dits longues durées sont à traité en premier.
+Les mentors auront accès aux tickets concernant le matériel et les élèves.
+* La catégorie du ticket :
+Les tickets ont plusieurs catégories : Retard, absence, retour, intervenant, communication pédagogie ...
+Les tickets sont accessibles en fonction du groupe auxquels appartiennent les différents utilisateurs. 
+Certaines informations peuvent déjà être intégrées dans la base de donnée de Ynov. Si intégration de projet il y a, certaine fonctionnalité devront être adaptées.
+***
+Configuration
+***
+**Y'Sup** est basé sur la technologie NodeJs.
+La version de NodeJS sur le projet est  la v20.10.0.
+Le projet se divise en deux parties : le front et le back. 
+
