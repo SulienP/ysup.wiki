@@ -9,7 +9,6 @@ Ce projet a été réalisé par :
 Comme dit précédemment,le projet **Y'Sup** provient d'un Hackathon proposé par [Nantes Ynov Campus](https://www.ynov.com/campus/nantes). Le but du projet était *Ce qui nous manque sur l'extranet*. Nous devions donc ajouter ou améliorer un service de l'extranet.
 
 ***
-
 #  Mais qu'est-ce que **Y'Sup**? 
 ***
 Nous avons constaté, en tant qu'étudiant, que l'utilisation de mail pour pouvoir contacter les personnes de l'administration peut s'avérer compliqué. 
