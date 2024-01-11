@@ -17,7 +17,7 @@ En effet, parfois, nous ne savions pas à qui nous adresser. Si ça devait être
 Nous avons alors réfléchi sur une solution de ticketing, c'est-à-dire, de proposer un système de ticket entre les élèves et les membres du staff. 
 Le but étant de pouvoir créer un ticket, de lui ajouter une catégorie comme par exemple absences ou bien retard.
 Le ticket sera alors remonté aux membres du staff concerné .
-Ainsi, les membres du staff pourront avoir accès aux tickets qui les concernes. 
+Ainsi, les membres du staff pourront avoir accès aux tickets qui les concerne. 
 Le staff pourrait également s'approprier le ticket, le mettant à différents états possibles, tel en cours ou bien traité. 
 **Y'Sup** propose un système de priorité sur les tickets, qui est défini par le staff.
 
@@ -26,10 +26,11 @@ Le staff pourrait également s'approprier le ticket, le mettant à différents �
 Comment lancer le projet
 ***
 **Y'Sup** est basé sur plusieurs technologies :
-- JavaScript en langage principal avec React
-- HTML/CSS pour le front
-- SQLite pour la base de donnée
-- Python pour l'insertion des données
+- [JavaScript](https://developer.mozilla.org/fr/docs/Web/JavaScript) en langage principal avec [React](https://fr.legacy.reactjs.org/).
+- [NodeJS](https://nodejs.org/en) est aussi utilisé.
+- [HTML](https://developer.mozilla.org/fr/docs/Web/HTML)/[CSS](https://developer.mozilla.org/fr/docs/Web/CSS) pour le front.
+- [SQLite](https://www.sqlite.org/index.html) pour la base de donnée .
+- [Python](https://www.python.org/) pour l'insertion des données
 Pour pouvoir lancer le projet :
 1. Cloner le [git](https://github.com/SulienP/ysup)
 2. Ouvrir 2 terminaux
@@ -59,13 +60,18 @@ Certaines informations peuvent déjà être intégrées dans la base de donnée 
 ***
 Configuration
 ***
-**Y'Sup** est basé sur la technologie [color=#FFFF00]NodeJs[/color].
-La version de NodeJS sur le projet est  la v20.10.0.
+**Y'Sup** est basé sur la technologie [NodeJs](https://nodejs.org/en).
+Le coté front lui utilise la technologie [React](https://fr.legacy.reactjs.org/).
+La version de NodeJS sur le projet est la v20.10.0.
 Le projet se divise en deux parties : le front et le back. 
 Les requêtes sql sont faites avec du JavaScript et sont du SQLLite.
 ***
 Fonctionnement concret back
 ***
-Le back fonctionne principalement grâce à deux fichiers:
-back/controllers/Database-bis.js
-back/controllers/Stuff.js
+Le back fonctionne principalement grâce à deux fichiers :
+back/controllers/Database-bis.js 
+back/controllers/stuff.js
+
+Le fichier Database-bis.js contient toutes les méthodes d'écriture/lecture/ouverture/fermeture de la base de donnée. 
+Il y a également le système de gestion des permissions. 
+Le fichier stuff.js contient lui toutes les méthodes asynchrones pour effectuer les requêtes sur la base de donnée.
