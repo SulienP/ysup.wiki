@@ -66,7 +66,7 @@ La version de NodeJS sur le projet est la v20.10.0.
 Le projet se divise en deux parties : le front et le back. 
 Les requêtes sql sont faites avec du JavaScript et sont du SQLLite.
 ***
-Fonctionnement concret back
+# Fonctionnement concret du back
 ***
 Le back fonctionne principalement grâce à deux fichiers :
 back/controllers/Database-bis.js 
@@ -75,3 +75,8 @@ back/controllers/stuff.js
 Le fichier Database-bis.js contient toutes les méthodes d'écriture/lecture/ouverture/fermeture de la base de donnée. 
 Il y a également le système de gestion des permissions. 
 Le fichier stuff.js contient lui toutes les méthodes asynchrones pour effectuer les requêtes sur la base de donnée.
+Eine automatische Antwort erfolgt per E-Mail im Serviceordner.
+
+***
+# Fonctionnement concret du front
+***
