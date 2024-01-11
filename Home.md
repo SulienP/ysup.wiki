@@ -3,15 +3,14 @@ Bienvenue sur la documentation de **Y'Sup**. **Y'Sup** provient d'un Hackathon r
 Ce projet a été réalisé par :
 * Kévin Chaffaux => [NockIA](https://github.com/NockIA)(front/back)
 * Steven Magaud => [steven04458](https://github.com/steven04458)(front)
-* Dorian Martin => [dodolerian](https://github.com/dodolerian)(bdd/back)
+* Dorian Martin => [dodolerian](https://github.com/dodolerian)(bdd)
 * Sulien Payraudeau => [SulienP](https://github.com/SulienP) (back)
 
 Comme dit précédemment,le projet **Y'Sup** provient d'un Hackathon proposé par [Nantes Ynov Campus](https://www.ynov.com/campus/nantes). Le but du projet était *Ce qui nous manque sur l'extranet*. Nous devions donc ajouter ou améliorer un service de l'extranet.
 
 ***
 
-# Mais qu'est-ce que **Y'Sup**? 
-
+#  Mais qu'est-ce que **Y'Sup**? 
 ***
 Nous avons constaté, en tant qu'étudiant, que l'utilisation de mail pour pouvoir contacter les personnes de l'administration peut s'avérer compliqué. 
 En effet, parfois, nous ne savions pas à qui nous adresser. Si ça devait être une personne de l'administration, de la pédagogie, de l'accueil . 
@@ -27,17 +26,20 @@ Le staff pourrait également s'approprier le ticket, le mettant à différents �
 Comment lancer le projet
 ***
 **Y'Sup** est basé sur plusieurs technologies :
-- JavaScript en langage principal
+- JavaScript en langage principal avec React
 - HTML/CSS pour le front
-- SQLite pour la base de donée
+- SQLite pour la base de donnée
+- Python pour l'insertion des données
 Pour pouvoir lancer le projet :
 1. Cloner le [git](https://github.com/SulienP/ysup)
 2. Ouvrir 2 terminaux
 3. Aller dans le dossier Front
-4. Exécuter `` npm run dev ``
-5. Aller dans le dossier Back avec le deuxième terminal.
-6. Exécuter `` nmm start ``  
-7. Aller sur [http://localhost:5173/](http://localhost:5173/)
+4. Exécuter `` npm i`` dans le terminale
+5. Exécuter `` npm run dev `` dans le terminale
+6. Aller dans le dossier Back avec le deuxième terminal.
+7. Exécuter ```npm i``
+8. Exécuter `` npm start ``  
+9. Aller sur [http://localhost:5173/](http://localhost:5173/)
 
 ***
 # Partie technique 
@@ -57,7 +59,13 @@ Certaines informations peuvent déjà être intégrées dans la base de donnée 
 ***
 Configuration
 ***
-**Y'Sup** est basé sur la technologie NodeJs.
+**Y'Sup** est basé sur la technologie [color=#FFFF00]NodeJs[/color].
 La version de NodeJS sur le projet est  la v20.10.0.
 Le projet se divise en deux parties : le front et le back. 
 Les requêtes sql sont faites avec du JavaScript et sont du SQLLite.
+***
+Fonctionnement concret back
+***
+Le back fonctionne principalement grâce à deux fichiers:
+back/controllers/Database-bis.js
+back/controllers/Stuff.js
