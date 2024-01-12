@@ -34,10 +34,10 @@ Pour pouvoir lancer le projet :
 1. Cloner le [git](https://github.com/SulienP/ysup)
 2. Ouvrir 2 terminaux
 3. Aller dans le dossier Front
-4. Exécuter `` npm i`` dans le terminale
+4. Exécuter `` npm i `` dans le terminale
 5. Exécuter `` npm run dev `` dans le terminale
 6. Aller dans le dossier Back avec le deuxième terminal.
-7. Exécuter ```npm i``
+7. Exécuter `` npm i ``
 8. Exécuter `` npm start ``  
 9. Aller sur [http://localhost:5173/](http://localhost:5173/)
 
@@ -75,6 +75,16 @@ Le fichier Database-bis.js contient toutes les méthodes d'écriture/lecture/ouv
 Il y a également le système de gestion des permissions. 
 Le fichier stuff.js contient lui toutes les méthodes asynchrones pour effectuer les requêtes sur la base de donnée.
 Eine automatische Antwort erfolgt per E-Mail im Serviceordner.
+Pour pouvoir ajouter une requête sql, il faudra le faire de la manière suivante :
+``
+exports."inséré le nom" =  async(req, res) =>  {
+ const group = await Database.Read(
+        DBPATH,
+}
+``
+En fonction de l'objectif de la requête, il faudra utiliser soit Database.Read pour tout ce qui ne modifiera pas la bdd et Database.Write pour tout ce qui concerne l'écriture, l'update ou modification de la bdd. 
+Il faudra ensuite mettre la requête sql et les différentes variables. 
+
 
 ***
 # Fonctionnement concret du front
