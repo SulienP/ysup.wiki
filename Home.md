@@ -73,6 +73,15 @@ La version de NodeJS sur le projet est la v20.10.0. \
 Le projet se divise en deux parties : le front et le back. \
 Les requêtes sql sont faites avec du JavaScript et sont du SQLite. 
 Ainsi que Python pour le seeder servant à générer les requêtes d'insertions pour la base de donnée. \ 
+
+***
+LOG
+***
+Voici les comptes admin detest:
+log admin: FisherKaitlyn@gmail.com
+mdp : password
+log user : JimenezErin@gmail.com
+mdp : password
 ***
 # Fonctionnement concret du back
 ***
