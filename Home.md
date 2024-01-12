@@ -72,7 +72,7 @@ Le côté front lui utilise la technologie [ReactJs](https://fr.legacy.reactjs.o
 La version de NodeJS sur le projet est la v20.10.0. \
 Le projet se divise en deux parties : le front et le back. \
 Les requêtes sql sont faites avec du JavaScript et sont du SQLite. 
-Ainsi que Python pour le seeder servant à générer les requêtes d'insertions pour la base de donnée. \ 
+Ainsi que Python pour le seeder servant à générer les requêtes d'insertions pour la base de donnée. 
 
 ***
 LOG
