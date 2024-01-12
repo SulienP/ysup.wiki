@@ -5,7 +5,7 @@ Ce projet a été réalisé par :
 * Steven Magaud => [steven04458](https://github.com/steven04458)(front)
 * Dorian Martin => [dodolerian](https://github.com/dodolerian)(bdd)
 * Sulien Payraudeau => [SulienP](https://github.com/SulienP) (back)
-* Kylian Oger => Feature autre groupe
+* Kylian Oger => Feature autre groupe\n
 Comme dit précédemment,le projet **Y'Sup** provient d'un Hackathon proposé par [Nantes Ynov Campus](https://www.ynov.com/campus/nantes). Le but du projet était *Ce qui nous manque sur l'extranet*. Nous devions donc ajouter ou améliorer un service de l'extranet.
 
 ***
