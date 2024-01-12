@@ -104,8 +104,8 @@ Le mail est envoyé depuis une adresse mail créé exprès pour ça : ```ysupyno
 # Fonctionnement concret du front
 
 Pour ce qui est du front concernant l'emplacement des fichiers important et leur fonctionnement il est nécéssaire de savoir : 
-- Le dossier components répertories tous les composants 
-- Le dossier config contient tous les fichier nécéssaire à la gestion des routes côté front, avec notamment la gestion de routes sécurisée nécéssitant un **jwt** valid pour y accéder  
-- Dans le dossier services on y retrouve le service permettant de récupérer le cookie contant le ***jwt*** 
-- Quant au dossier utils il contient les constants importante et global au projet côté front, comme l'adresse de l'api
+- Le dossier ```components``` répertories tous les composants 
+- Le dossier ```config``` contient tous les fichier nécéssaire à la gestion des routes côté front, avec notamment la gestion de routes sécurisée nécéssitant un **jwt** valid pour y accéder  
+- Dans le dossier ```services``` on y retrouve le service permettant de récupérer le cookie contant le ***jwt*** 
+- Quant au dossier ```utils``` il contient les constants importante et global au projet côté front, comme l'adresse de l'api
 ***
