@@ -22,6 +22,7 @@ Le staff pourrait également s'approprier le ticket, le mettant à différents �
 **Y'Sup** propose un système de priorité sur les tickets, qui est défini par le staff.
 
 **Y'Supp** serait accessible depuis l'extranet et pourrait être déployé dans l'application. 
+
 ***
 Comment lancer le projet
 ***
@@ -59,7 +60,7 @@ Les tickets ont plusieurs catégories : Retard, absence, retour, intervenant, c
 Les tickets sont accessibles en fonction du groupe auxquels appartiennent les différents utilisateurs. 
 Certaines informations peuvent déjà être intégrées dans la base de donnée de Ynov. Si intégration de projet il y a, certaine fonctionnalité devront être adaptées.
 
-L'organisation du projet se fait grâce à un trello https://trello.com/b/MThVUYPL/hackatons .  
+L'organisation du projet se fait grâce à un trello https://trello.com/b/MThVUYPL/hackatons.  
 Quand on intègre une nouvelle feature, il faut l'indiquer sur le trello et créer une branch correspondante sur le git.  
 Toutes les branch du git doivent partir de dev et tout merge dans dev ou dans main nécessite un pull request.  
 
@@ -67,10 +68,10 @@ Toutes les branch du git doivent partir de dev et tout merge dans dev ou dans ma
 Configuration
 ***
 **Y'Sup** est basé sur la technologie [NodeJs](https://nodejs.org/en). \
-Le coté front lui utilise la technologie [React](https://fr.legacy.reactjs.org/). \
+Le côté front lui utilise la technologie [React](https://fr.legacy.reactjs.org/). \
 La version de NodeJS sur le projet est la v20.10.0. \
 Le projet se divise en deux parties : le front et le back. \
-Les requêtes sql sont faites avec du JavaScript et sont du SQLLite. 
+Les requêtes sql sont faites avec du JavaScript et sont du SQLite. 
 ***
 # Fonctionnement concret du back
 ***
@@ -93,6 +94,7 @@ exports."inséré le nom" =  async(req, res) =>  {
 En fonction de l'objectif de la requête, il faudra utiliser soit Database.Read pour tout ce qui ne modifiera pas la bdd et Database.Write pour tout ce qui concerne l'écriture, l'update ou modification de la bdd. 
 Il faudra ensuite mettre la requête sql et les différentes variables.  
 L'envoie de mail fonction grâce à [nodemailer](https://nodemailer.com/) et récupère des tokens OAuth2 .
+Le mail est envoyé depuis une adresse mail créé exprès pour ça : ```ysupynov@gmail.com``
 ***
 # Fonctionnement concret du front
 ***
