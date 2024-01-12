@@ -7,6 +7,13 @@ Ce projet a été réalisé par :
 * Sulien Payraudeau => [SulienP](https://github.com/SulienP) (back)
 * Kylian Oger => Feature autre groupe \
 Comme dit précédemment,le projet **Y'Sup** provient d'un Hackathon proposé par [Nantes Ynov Campus](https://www.ynov.com/campus/nantes). Le but du projet était *Ce qui nous manque sur l'extranet*. Nous devions donc ajouter ou améliorer un service de l'extranet.
+***
+Feature
+***
+Les features fait sur le projets sont:
+Code pour un autre groupe (Kylian orger)
+Correction d'orthographe
+Photo avec le staff (Camille) 
 
 ***
 #  Mais qu'est-ce que **Y'Sup**? 
