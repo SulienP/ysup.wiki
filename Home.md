@@ -68,10 +68,11 @@ Toutes les branch du git doivent partir de dev et tout merge dans dev ou dans ma
 Configuration
 ***
 **Y'Sup** est basé sur la technologie [NodeJs](https://nodejs.org/en). \
-Le côté front lui utilise la technologie [React](https://fr.legacy.reactjs.org/). \
+Le côté front lui utilise la technologie [ReactJs](https://fr.legacy.reactjs.org/). \
 La version de NodeJS sur le projet est la v20.10.0. \
 Le projet se divise en deux parties : le front et le back. \
 Les requêtes sql sont faites avec du JavaScript et sont du SQLite. 
+Ainsi que Python pour le seeder servant à générer les requêtes d'insertions pour la base de donnée. \ 
 ***
 # Fonctionnement concret du back
 ***
@@ -83,11 +84,15 @@ Le fichier Database-bis.js contient toutes les méthodes d'écriture/lecture/ouv
 Il y a également le système de gestion des permissions. 
 Le fichier stuff.js contient lui toutes les méthodes asynchrones pour effectuer les requêtes sur la base de donnée.
 Eine automatische Antwort erfolgt per E-Mail im Serviceordner.
-Pour pouvoir ajouter une requête sql, il faudra le faire de la manière suivante  \
+Pour pouvoir ajouter une requête sql, il faudra le faire de la manière suivante.
+Le fichier ```routes/stuff.js``` répertorie lui des routes afin d'accéder aux requêtes du back \
+
 ``
 exports."inséré le nom" =  async(req, res) =>  {
  const group = await Database.Read(
         DBPATH,
+        SQL_REQUEST,
+        DATAS
 }
 ``
 \
@@ -97,4 +102,10 @@ L'envoie de mail fonction grâce à [nodemailer](https://nodemailer.com/) et ré
 Le mail est envoyé depuis une adresse mail créé exprès pour ça : ```ysupynov@gmail.com``
 ***
 # Fonctionnement concret du front
+
+Pour ce qui est du front concernant l'emplacement des fichiers important et leur fonctionnement il est nécéssaire de savoir : \
+- Le dossier components répertories tous les composants \ 
+- Le dossier config contient tous les fichier nécéssaire à la gestion des routes côté front, avec notamment la gestion de routes sécurisée nécéssitant un **jwt** valid pour y accéder \ 
+- Dans le dossier services on y retrouve le service permettant de récupérer le cookie contant le ***jwt*** \
+- Quant au dossier utils il contient les constants importante et global au projet côté front, comme l'adresse de l'api
 ***
