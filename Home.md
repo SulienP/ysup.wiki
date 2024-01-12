@@ -58,15 +58,19 @@ Les mentors auront accès aux tickets concernant le matériel et les élèves.
 Les tickets ont plusieurs catégories : Retard, absence, retour, intervenant, communication pédagogie ...
 Les tickets sont accessibles en fonction du groupe auxquels appartiennent les différents utilisateurs. 
 Certaines informations peuvent déjà être intégrées dans la base de donnée de Ynov. Si intégration de projet il y a, certaine fonctionnalité devront être adaptées.
-\
+
+L'organisation du projet se fait grâce à un trello https://trello.com/b/MThVUYPL/hackatons .  
+Quand on intègre une nouvelle feature, il faut l'indiquer sur le trello et créer une branch correspondante sur le git.  
+Toutes les branch du git doivent partir de dev et tout merge dans dev ou dans main nécessite un pull request.  
+
 ***
 Configuration
 ***
-**Y'Sup** est basé sur la technologie [NodeJs](https://nodejs.org/en).
-Le coté front lui utilise la technologie [React](https://fr.legacy.reactjs.org/).
-La version de NodeJS sur le projet est la v20.10.0.
-Le projet se divise en deux parties : le front et le back. 
-Les requêtes sql sont faites avec du JavaScript et sont du SQLLite.
+**Y'Sup** est basé sur la technologie [NodeJs](https://nodejs.org/en). \
+Le coté front lui utilise la technologie [React](https://fr.legacy.reactjs.org/). \
+La version de NodeJS sur le projet est la v20.10.0. \
+Le projet se divise en deux parties : le front et le back. \
+Les requêtes sql sont faites avec du JavaScript et sont du SQLLite. 
 ***
 # Fonctionnement concret du back
 ***
@@ -87,9 +91,8 @@ exports."inséré le nom" =  async(req, res) =>  {
 ``
 \
 En fonction de l'objectif de la requête, il faudra utiliser soit Database.Read pour tout ce qui ne modifiera pas la bdd et Database.Write pour tout ce qui concerne l'écriture, l'update ou modification de la bdd. 
-Il faudra ensuite mettre la requête sql et les différentes variables. 
-
-
+Il faudra ensuite mettre la requête sql et les différentes variables.  
+L'envoie de mail fonction grâce à [nodemailer](https://nodemailer.com/) et récupère des tokens OAuth2 .
 ***
 # Fonctionnement concret du front
 ***
