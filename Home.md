@@ -41,8 +41,8 @@ Pour pouvoir lancer le projet :
 6. Aller dans le dossier Back avec le deuxième terminal.
 7. Exécuter `` npm i ``
 8. Exécuter `` npm start ``  
-9. Aller sur [http://localhost:5173/](http://localhost:5173/)
-\
+9. Aller sur [http://localhost:5173/](http://localhost:5173/)  
+
 ***
 # Partie technique 
 ***
