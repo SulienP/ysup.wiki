@@ -21,7 +21,7 @@ Ainsi, les membres du staff pourront avoir accès aux tickets qui les concerne.
 Le staff pourrait également s'approprier le ticket, le mettant à différents états possibles, tel en cours ou bien traité. 
 **Y'Sup** propose un système de priorité sur les tickets, qui est défini par le staff.
 
-**Y'Supp** serait accessible depuis l'extranet et pourrait être déployé dans l'application. \
+**Y'Supp** serait accessible depuis l'extranet et pourrait être déployé dans l'application. 
 ***
 Comment lancer le projet
 ***
