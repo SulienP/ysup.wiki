@@ -77,11 +77,11 @@ Ainsi que Python pour le seeder servant à générer les requêtes d'insertions 
 ***
 LOG
 ***
-Voici les comptes admin detest:
-log admin: FisherKaitlyn@gmail.com
-mdp : password
-log user : JimenezErin@gmail.com
-mdp : password
+Voici les comptes admin de test:
+log admin: FisherKaitlyn@gmail.com  
+mdp : password  
+log user : JimenezErin@gmail.com  
+mdp : password  
 ***
 # Fonctionnement concret du back
 ***
